@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 24.75 24.75"
+     width="24"
+     height="24"
+     fill="white">
+
+  <!-- Thick bar -->
+  <rect x="0" y="2.5" width="24.75" height="3.5" rx="1.75"/>
+
+  <!-- Medium bar -->
+  <rect x="0" y="10.0" width="24.75" height="2.5" rx="1.25"/>
+
+  <!-- Thin bar -->
+  <rect x="0" y="17.5" width="24.75" height="1.5" rx="0.75"/>
+
+</svg>

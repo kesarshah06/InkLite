@@ -1,0 +1,23 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>circle.svg</file>
+    <file>rectangle.svg</file>
+    <file>hexagon.svg</file>
+    <file>line.svg</file>
+    <file>polyline.svg</file>
+    <file>brush.png</file>
+    <file>bucket.png</file>
+    <file>text.svg</file>
+    <file>eraser.png</file>
+    <file>select.svg</file>
+    <file>font_size.svg</file>
+    <file>stroke.svg</file>
+    <file>undo.svg</file>
+    <file>redo.svg</file>
+    <file>freehand.svg</file>
+    <file>cut.svg</file>
+    <file>copy.svg</file>
+    <file>paste.svg</file>
+  </qresource>
+
+</RCC>
